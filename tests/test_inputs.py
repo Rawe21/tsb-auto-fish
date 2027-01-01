@@ -5,6 +5,9 @@ from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "app"))
 
+if sys.platform == "win32":
+    raise unittest.SkipTest("X11 input tests are Linux-only")
+
 import inputs
 import x11
 

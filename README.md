@@ -188,10 +188,11 @@ gives the exact command for Ubuntu/Debian, Fedora and Arch).
 | `app/report.py`, `app/shapes.py`, `app/settings.py`, `app/check.py` | F8 screenshots, drawing, saved settings, self-check. |
 | `app/catches/log.csv`, `app/screenshots/` | Created at runtime; git-ignored. |
 
-Tests use only the Python standard library:
+Tests use only the Python standard library (`numpy` too):
 
 ```sh
-python3 -m unittest discover -s tests -v
+python3 -m unittest discover -s tests -v      # Linux
+py -3 -m unittest discover -s tests -v        # Windows (X11-only input tests skip)
 ```
 
 They cover the bite detector, prompt/prize maths, camera calibration, anti-AFK, input
