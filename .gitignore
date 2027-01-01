@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+app/settings.json
+app/lake_prompt.json
+app/catches/
+app/screenshots/
+.venv/
+build/
+dist/
+*.spec
